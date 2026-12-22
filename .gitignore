@@ -1,0 +1,32 @@
+# Rust build artifacts
+/target/
+**/*.rs.bk
+*.pdb
+
+# Local PoE2 extracted data, indices, and corpora
+/data/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.db
+*.parquet
+*.jsonl
+
+# Model checkpoints, weights, and tokenizers
+/checkpoints/
+*.gguf
+*.safetensors
+*.pt
+*.bin
+
+# Compiled GPU artifacts & logs
+*.cubin
+*.ptx
+*.log
+*.tmp
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,18 @@
+[package]
+name = "poe2-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+poe2-cuda = { path = "../poe2-cuda" }
+poe2-engine = { path = "../poe2-engine" }
+poe2-eval = { path = "../poe2-eval" }
+poe2-ingest = { path = "../poe2-ingest" }
+poe2-kb = { path = "../poe2-kb" }
+poe2-runtime = { path = "../poe2-runtime" }
+serde_json.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true

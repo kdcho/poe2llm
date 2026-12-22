@@ -1,0 +1,15 @@
+[package]
+name = "poe2-ingest"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+oozextract.workspace = true
+poe2-kb = { path = "../poe2-kb" }
+reqwest.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tracing.workspace = true

@@ -1,0 +1,15 @@
+[package]
+name = "poe2-engine"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+memmap2.workspace = true
+parquet.workspace = true
+poe2-cuda = { path = "../poe2-cuda" }
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tracing.workspace = true

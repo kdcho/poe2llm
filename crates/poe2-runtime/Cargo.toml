@@ -1,0 +1,14 @@
+[package]
+name = "poe2-runtime"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+poe2-engine = { path = "../poe2-engine" }
+poe2-kb = { path = "../poe2-kb" }
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
